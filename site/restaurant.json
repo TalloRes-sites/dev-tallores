@@ -1,29 +1,29 @@
 {
-  "name": "Brasserie Lindeboom",
-  "cuisine": "Brasserie",
+  "name": "Tallores",
   "address": {
-    "street": "Ijzerenleen 21",
+    "street": "borchtstraat 30",
     "postalCode": "2800",
     "city": "Mechelen",
     "country": "BE"
   },
-  "geo": {
-    "lat": 51.0259,
-    "lng": 4.4776
-  },
-  "phone": "015 00 00 00",
-  "email": "hallo@brasserielindeboom.be",
+  "phone": "32472640124",
+  "email": "francis_foubert@hotmail.com",
   "hours": [
+    {
+      "day": 0,
+      "ranges": [
+        [
+          "07:00",
+          "12:00"
+        ]
+      ]
+    },
     {
       "day": 1,
       "ranges": [
         [
-          "12:00",
-          "14:00"
-        ],
-        [
-          "18:00",
-          "22:00"
+          "07:00",
+          "12:00"
         ]
       ]
     },
@@ -31,12 +31,8 @@
       "day": 2,
       "ranges": [
         [
-          "12:00",
-          "14:00"
-        ],
-        [
-          "18:00",
-          "22:00"
+          "07:00",
+          "12:00"
         ]
       ]
     },
@@ -44,12 +40,8 @@
       "day": 3,
       "ranges": [
         [
-          "12:00",
-          "14:00"
-        ],
-        [
-          "18:00",
-          "22:00"
+          "07:00",
+          "12:00"
         ]
       ]
     },
@@ -57,12 +49,8 @@
       "day": 4,
       "ranges": [
         [
-          "12:00",
-          "14:00"
-        ],
-        [
-          "18:00",
-          "22:00"
+          "07:00",
+          "12:00"
         ]
       ]
     },
@@ -70,8 +58,12 @@
       "day": 5,
       "ranges": [
         [
-          "18:00",
-          "22:30"
+          "07:00",
+          "12:00"
+        ],
+        [
+          "16:00",
+          "19:30"
         ]
       ]
     },
@@ -79,29 +71,27 @@
       "day": 6,
       "ranges": [
         [
-          "12:00",
-          "15:00"
+          "07:00",
+          "12:00"
+        ],
+        [
+          "16:00",
+          "19:30"
         ]
       ]
     }
   ],
-  "closures": [
-    {
-      "date": "2026-12-24"
-    },
-    {
-      "date": "2026-12-25"
-    }
-  ],
+  "closures": [],
   "company": {
-    "name": "Brasserie Lindeboom BV",
-    "enterpriseNumber": "BE 0123.456.789"
+    "name": "Tallores",
+    "enterpriseNumber": "BE123456789"
   },
-  "widgetFormId": "mjrbnz296awyjw",
+  "widgetFormId": "m4sppwwiivixdz",
+  "widgetUrl": "https://widget-dev.tallores.com/form/m4sppwwiivixdz",
   "vouchers": {
     "enabled": true,
-    "url": "https://vouchers.tallores.com/lindeboom"
+    "url": "https://vouchers-dev.tallores.com/m4sppwwiivixdz"
   },
-  "maxOnlinePartySize": 10,
-  "siteUrl": "https://lindeboom.tallores.site"
+  "maxOnlinePartySize": 8,
+  "siteUrl": "https://dev-tallores.tallores.site"
 }
